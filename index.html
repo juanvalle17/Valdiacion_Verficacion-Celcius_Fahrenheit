@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Conversor de Temperaturas</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Conversor de Celsius a Fahrenheit</h1>
+    <!-- Tarjeta de ayuda con fórmula -->
+    <div class="help-card">
+      <div class="help-icon">💡</div>
+      <div class="help-content">
+        <h4>Fórmula de conversión:</h4>
+        <p><strong>°F = (°C × 9/5) + 32</strong></p>
+        <small>Pasa el cursor aquí para ver la fórmula</small>
+      </div>
+    </div>
+    
+    <input type="text" id="inputCelsius" placeholder="Ingrese temperatura en °C" />
+    <div class="buttons">
+      <button onclick="agregarTemperatura()">Agregar</button>
+      <button onclick="finalizar()">Finalizar</button>
+    </div>
+
+    <p id="mensaje"></p>
+
+    <div id="resultados"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
